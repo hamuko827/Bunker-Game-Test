@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cwufj281u3or"]
+
+[ext_resource type="Script" uid="uid://d35w86elu6nih" path="res://Pickup_Item.gd" id="1_fy0l2"]
+[ext_resource type="PackedScene" uid="uid://bwkbthj73i8ol" path="res://GLB (recommended)/Small Props/jerrycan_1.glb" id="2_fvwr1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(0.2911377, 0.46728516, 0.39556885)
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=78113817]
+script = ExtResource("1_fy0l2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1029730829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0029907227, 0.26635742, -0.03164673)
+shape = SubResource("BoxShape3D_bhunq")
+
+[node name="jerrycan_12" parent="." unique_id=1481544328 instance=ExtResource("2_fvwr1")]
