@@ -1,0 +1,13 @@
+res://Scenes/Main.tscn
+res://Pickup_Item.gd
+res://Player.gd
+res://Scenes/Can.tscn
+res://Scenes/Player.tscn
+res://Scenes/HUD.tscn
+res://Scenes/Water.tscn
+res://Scripts/Pickup_Item.gd
+res://Scripts/Player.gd
+res://Items/Gun.tscn
+res://Scenes/drop_zone.gd
+res://Scripts/Hud.gd
+res://Scenes/RoomBase.tscn

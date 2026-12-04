@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://wlvlfcbaia7i"]
+
+[ext_resource type="Script" uid="uid://d35w86elu6nih" path="res://Scripts/Pickup_Item.gd" id="1_qly5w"]
+[ext_resource type="PackedScene" uid="uid://cr1gjf6tcavew" path="res://3D Assets/Items & Weapons/canned_food_mp_1.glb" id="2_k1agc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sd512"]
+size = Vector3(0.28741455, 0.43188477, 0.31921387)
+
+[node name="Food" type="RigidBody3D" unique_id=78113817]
+script = ExtResource("1_qly5w")
+item_name = "Food"
+item_id = &"1"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1029730829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0023040771, 0.21032715, 0.0016174316)
+shape = SubResource("BoxShape3D_sd512")
+
+[node name="canned_food_mp_12" parent="." unique_id=1166159251 instance=ExtResource("2_k1agc")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)

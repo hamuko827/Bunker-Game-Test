@@ -1,11 +1,13 @@
+CollisionShape3D
+CSGBox3D
+Area3D
+Node3D
+StaticBody3D
+RigidBody3D
 Label
 ColorRect
 CanvasLayer
-CollisionShape3D
-RigidBody3D
 Marker3D
-CSGBox3D
 RayCast3D
 Camera3D
-Node3D
 CharacterBody3D

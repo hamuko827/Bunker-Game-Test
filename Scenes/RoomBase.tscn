@@ -1,25 +1,25 @@
 [gd_scene format=4 uid="uid://e5wqph3gn63w"]
 
-[ext_resource type="PackedScene" uid="uid://caqe8xt4kvke2" path="res://GLB (recommended)/Modular Structures/wall_2_1.glb" id="1_6756i"]
-[ext_resource type="PackedScene" uid="uid://b6w7wkv3sb1nc" path="res://GLB (recommended)/Modular Structures/wall_1_1_half.glb" id="2_0khv3"]
-[ext_resource type="PackedScene" uid="uid://dqnh2xhcfmskk" path="res://GLB (recommended)/Modular Structures/doorway_2_1_half.glb" id="3_oks16"]
-[ext_resource type="PackedScene" uid="uid://rowlhcuq5as4" path="res://GLB (recommended)/Modular Structures/side_doorway_2.glb" id="4_i4xeu"]
-[ext_resource type="PackedScene" uid="uid://co1okt186oq4k" path="res://GLB (recommended)/Modular Structures/floor_ceiling_1.glb" id="5_d12da"]
-[ext_resource type="Texture2D" uid="uid://u81j6bqcfj3l" path="res://GLB (recommended)/Modular Structures/wall_1_2_rounded_corner_1_wall_6.png" id="6_0khv3"]
-[ext_resource type="PackedScene" uid="uid://cgah61c54md2c" path="res://GLB (recommended)/Modular Structures/floor_ceiling_3.glb" id="6_yaeby"]
-[ext_resource type="PackedScene" uid="uid://kxfyeulopso0" path="res://GLB (recommended)/Modular Structures/floor_ceiling_2.glb" id="7_bvxbv"]
-[ext_resource type="PackedScene" uid="uid://c4scvt4iw307u" path="res://GLB (recommended)/Modular Structures/window_2_1_double.glb" id="7_bypqv"]
-[ext_resource type="PackedScene" uid="uid://6sjferk5s7ic" path="res://GLB (recommended)/Modular Structures/wall_1_3_half.glb" id="8_bypqv"]
-[ext_resource type="PackedScene" uid="uid://eu67rna7p81h" path="res://GLB (recommended)/Modular Structures/stairs_5_wood.glb" id="9_sku05"]
-[ext_resource type="PackedScene" uid="uid://5g1whanr7331" path="res://GLB (recommended)/Modular Structures/pillar_2.glb" id="10_fklfl"]
-[ext_resource type="Material" uid="uid://3tv0fsm5r4p3" path="res://GLB (recommended)/Modular Structures/Wood.tres" id="11_v35fx"]
-[ext_resource type="Texture2D" uid="uid://bxf5m4v3ob2rs" path="res://GLB (recommended)/Modular Structures/game_ready_-_wooden_railing_0.jpg" id="12_2mod2"]
-[ext_resource type="Texture2D" uid="uid://c8glbuvxglr1l" path="res://GLB (recommended)/Modular Structures/game_ready_-_wooden_railing_1.png" id="13_60c42"]
-[ext_resource type="Texture2D" uid="uid://dlu0uuo06jkg0" path="res://GLB (recommended)/Modular Structures/game_ready_-_wooden_railing_2.png" id="14_5jl5q"]
-[ext_resource type="PackedScene" uid="uid://b2kr0jbka7mlf" path="res://GLB (recommended)/Modular Structures/window_2_2_double.glb" id="17_sku05"]
-[ext_resource type="PackedScene" uid="uid://bg2x0kthph3tb" path="res://GLB (recommended)/Modular Structures/window_2_2_single.glb" id="18_fklfl"]
-[ext_resource type="PackedScene" uid="uid://dg4bsk2eqhmi1" path="res://GLB (recommended)/Modular Structures/window_2_1_single.glb" id="19_v35fx"]
-[ext_resource type="PackedScene" uid="uid://db1jwjv6b6yo0" path="res://GLB (recommended)/Modular Structures/doorway_2.glb" id="20_2mod2"]
+[ext_resource type="PackedScene" uid="uid://caqe8xt4kvke2" path="res://3D Assets/Modular Structures/wall_2_1.glb" id="1_6756i"]
+[ext_resource type="PackedScene" uid="uid://b6w7wkv3sb1nc" path="res://3D Assets/Modular Structures/wall_1_1_half.glb" id="2_0khv3"]
+[ext_resource type="PackedScene" uid="uid://dqnh2xhcfmskk" path="res://3D Assets/Modular Structures/doorway_2_1_half.glb" id="3_oks16"]
+[ext_resource type="PackedScene" uid="uid://rowlhcuq5as4" path="res://3D Assets/Modular Structures/side_doorway_2.glb" id="4_i4xeu"]
+[ext_resource type="PackedScene" uid="uid://co1okt186oq4k" path="res://3D Assets/Modular Structures/floor_ceiling_1.glb" id="5_d12da"]
+[ext_resource type="Texture2D" uid="uid://u81j6bqcfj3l" path="res://3D Assets/Modular Structures/wall_1_2_rounded_corner_1_wall_6.png" id="6_0khv3"]
+[ext_resource type="PackedScene" uid="uid://cgah61c54md2c" path="res://3D Assets/Modular Structures/floor_ceiling_3.glb" id="6_yaeby"]
+[ext_resource type="PackedScene" uid="uid://kxfyeulopso0" path="res://3D Assets/Modular Structures/floor_ceiling_2.glb" id="7_bvxbv"]
+[ext_resource type="PackedScene" uid="uid://c4scvt4iw307u" path="res://3D Assets/Modular Structures/window_2_1_double.glb" id="7_bypqv"]
+[ext_resource type="PackedScene" uid="uid://6sjferk5s7ic" path="res://3D Assets/Modular Structures/wall_1_3_half.glb" id="8_bypqv"]
+[ext_resource type="PackedScene" uid="uid://eu67rna7p81h" path="res://3D Assets/Modular Structures/stairs_5_wood.glb" id="9_sku05"]
+[ext_resource type="PackedScene" uid="uid://5g1whanr7331" path="res://3D Assets/Modular Structures/pillar_2.glb" id="10_fklfl"]
+[ext_resource type="Material" uid="uid://3tv0fsm5r4p3" path="res://3D Assets/Modular Structures/Wood.tres" id="11_v35fx"]
+[ext_resource type="Texture2D" uid="uid://bxf5m4v3ob2rs" path="res://3D Assets/Modular Structures/game_ready_-_wooden_railing_0.jpg" id="12_2mod2"]
+[ext_resource type="Texture2D" uid="uid://c8glbuvxglr1l" path="res://3D Assets/Modular Structures/game_ready_-_wooden_railing_1.png" id="13_60c42"]
+[ext_resource type="Texture2D" uid="uid://dlu0uuo06jkg0" path="res://3D Assets/Modular Structures/game_ready_-_wooden_railing_2.png" id="14_5jl5q"]
+[ext_resource type="PackedScene" uid="uid://b2kr0jbka7mlf" path="res://3D Assets/Modular Structures/window_2_2_double.glb" id="17_sku05"]
+[ext_resource type="PackedScene" uid="uid://bg2x0kthph3tb" path="res://3D Assets/Modular Structures/window_2_2_single.glb" id="18_fklfl"]
+[ext_resource type="PackedScene" uid="uid://dg4bsk2eqhmi1" path="res://3D Assets/Modular Structures/window_2_1_single.glb" id="19_v35fx"]
+[ext_resource type="PackedScene" uid="uid://db1jwjv6b6yo0" path="res://3D Assets/Modular Structures/doorway_2.glb" id="20_2mod2"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0khv3"]
 albedo_texture = ExtResource("6_0khv3")
@@ -176,7 +176,7 @@ transform = Transform3D(1, 0, 0, 0, 0.35, 0, 0, 0, 1, 5, 0, 6)
 transform = Transform3D(4.371139e-08, -3.821371e-15, -1, -8.742278e-08, -1, 0, -1, 8.742278e-08, -4.371139e-08, 8, 6, 5)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half11" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half11" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -184,7 +184,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(4.371139e-08, -3.821371e-15, -1, -8.742278e-08, -1, 0, -1, 8.742278e-08, -4.371139e-08, 8, 6, 3)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half12" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half12" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -192,7 +192,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(4.371139e-08, -3.821371e-15, -1, -8.742278e-08, -1, 0, -1, 8.742278e-08, -4.371139e-08, 8, 6, 1)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half13" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half13" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -200,7 +200,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(2.9802322e-08, -1.7763568e-15, 1.0000001, -8.742278e-08, -1, -1.7158289e-15, 1.0000001, -8.742278e-08, -2.9802322e-08, -8, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half22" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half22" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -208,7 +208,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(2.9802322e-08, -1.7763568e-15, 1.0000001, -8.742278e-08, -1, -1.7158289e-15, 1.0000001, -8.742278e-08, -2.9802322e-08, -8, 6, 2)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half23" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half23" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -216,7 +216,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(2.9802322e-08, -1.7763568e-15, 1.0000001, -8.742278e-08, -1, -1.7158289e-15, 1.0000001, -8.742278e-08, -2.9802322e-08, -8, 6, 4)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half24" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half24" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -224,7 +224,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(2.9802322e-08, -1.7763568e-15, 1.0000001, -8.742278e-08, -1, -1.7158289e-15, 1.0000001, -8.742278e-08, -2.9802322e-08, -8, 6, 6)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half25" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half25" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -232,7 +232,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 7, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half14" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half14" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -240,7 +240,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 5, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half15" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half15" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -248,7 +248,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 3, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half16" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half16" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -256,7 +256,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 1, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half17" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half17" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -264,7 +264,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -1, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half18" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half18" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -272,7 +272,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -3, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half19" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half19" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -280,7 +280,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -5, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half20" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half20" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
@@ -288,7 +288,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, -7, 6, 0)
 metadata/_edit_group_ = true
 
-[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half21" index="0" unique_id=457214958]
+[node name="wall_1_3_half" parent="UpperArea/wall_1_3_half21" index="0" unique_id=1693633242]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 surface_material_override/1 = SubResource("StandardMaterial3D_0khv3")
 
